@@ -43,7 +43,7 @@ within the layout earn their place by countability, not authority: stable
 singletons (the hot + cold files) live at root; growing collections
 (dreams/ = one file/day, threads/ = the theme set) live in folders. NAMES are
 convention, ROLES are architecture: a
-consistent find-replace fork (MEMORY/USER -> brain/human) is safe in
+consistent find-replace fork (MEMORY/USER → brain/human) is safe in
 non-hermes hosts; hermes binds the exact filenames in its memory tool.
 Kit ships fixed names (procedures reference concrete paths).
 
@@ -52,8 +52,8 @@ Kit ships fixed names (procedures reference concrete paths).
    architecture.md — skeletons with the authoring rules inline.
 2. `threads/` — the theme-file system: naming, status labels (ACTIVE/PARKED/
    COMPLETED), a file-top `**Key points:**` living digest (across dates), the
-   mark set (important / open question / next action / done / contested; no
-   mark = neutral, the default), the folder rhyme, lifecycle +
+   mark set (must-not-lose / open question / next action / done / spine;
+   no mark = neutral, the default), the folder rhyme, lifecycle +
    janitor rules. Durable project detail goes in the project's AGENTS.md
    (progressive discovery), not in threads.
 3. `prompts/` — the dream (consolidation) and the nap (compression), ported

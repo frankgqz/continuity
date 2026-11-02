@@ -6,4 +6,4 @@ channel file here. The dream appends dated demotions and promotes keepers
 to USER.md.
 
 <!-- Agent notes: dated facts keep their dates; whole-entry edits only;
-     the family never reads this — plain working notes are fine. -->
+     the family never reads this — plain working notes are fine. -→

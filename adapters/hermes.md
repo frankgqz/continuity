@@ -3,13 +3,13 @@
 Hermes does all three host requirements natively, so this adapter is mostly
 "where things already are."
 
-## Mapping (kit layout -> hermes)
-- `memory/MEMORY.md` + `memory/USER.md` -> hermes's native memory store
+## Mapping (kit layout → hermes)
+- `memory/MEMORY.md` + `memory/USER.md` → hermes's native memory store
   (injected every session; edited via the memory tool, which enforces the
   caps — the kit's full-entry rule is the memory tool's replace rule).
-- `cold-user.md` / `cold-memory.md` -> the cold tiers (hermes users often
+- `cold-user.md` / `cold-memory.md` → the cold tiers (hermes users often
   name them personally — frank.md / hermes.md — names beat symmetry).
-- `memory/threads/`, `memory/dreams/`, `memory/INDEX.md` -> the notes folder
+- `memory/threads/`, `memory/dreams/`, `memory/INDEX.md` → the notes folder
   (whatever the notes mount points at).
 
 ## Loading

@@ -5,6 +5,6 @@
      `[sensitive — user's call]`. FROZEN: the dream may READ this file for
      context (the one archive exception — never any other archive folder)
      but NEVER writes it. Facts move up to cold-user.md in-session as they
-     get consulted. -->
+     get consulted. -→
 
 - historical: ...

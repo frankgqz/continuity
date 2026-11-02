@@ -47,14 +47,15 @@ people underestimate:
   resolve. Scales with content — a short chat earns a line or two. This is
   the five-second read; the entries below are the full one.
 - **Dated entries as `##` headings.** Headings are structure and never marked.
-- **Marks on the sub-points.** Four glyphs and a default:
+- **Marks on the sub-points.** Five glyphs and a default:
 
   | mark | means |
   |------|-------|
   | `!`  | must-not-lose: if this line vanished, future work would collapse |
   | `?`  | unknown / unsettled / contested — anything not yet resolved |
-  | `->` | next action |
+  | `→`  | next action |
   | `✓`  | done, with its one-line resolution |
+  | `-`  | spine: the rare line that must survive a skim (one per entry) |
   | none | neutral note (the default — plain life needs no marking) |
 
   The arc is the whole lifecycle: `?` (not yet known) → `✓` (settled). Friction
@@ -66,10 +67,16 @@ people underestimate:
 The small rules matter more than they look, because markdown will betray you
 politely: a mark at line start works, a `>` becomes a blockquote, a `*` becomes
 a bullet, a `1.` mid-line becomes a list and steals your syntax highlighting,
-and a four-space indent becomes a code block. Marks live at the start of
-sub-points (hanging at column 1, text at column 4, wraps at column 4), rank numbers use `1:`, indents stay at three
-spaces. A mark that needs a legend is too clever — these four can't be
-confused for anything else.
+and a four-space indent becomes a code block. So: a mark hangs at column 1
+followed by ONE space — text at column 3 — and continuation lines indent one
+space (column 2, the whisper column: outside markdown's list scope, so the
+list formatting never carries to the next line). Rank numbers use `1:`. Marks
+are positional: a glyph is a mark only at column 1 — the same character
+deeper in is prose, and a wrap line never begins with one. The `-` spine gets
+one more rule: its content column (column 3) stays in the register — a spine
+may breathe across lines — and it earns its keep only by being rare, one per
+entry. A mark that needs a legend is too clever — these can't be confused
+for anything else.
 
 And one division of labor that keeps everything from bloating: **project
 knowledge lives in the project's own `AGENTS.md`** (which every serious tool

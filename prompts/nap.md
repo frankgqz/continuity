@@ -30,7 +30,7 @@ partial — forced cuts are worse than missing a target. Don't churn entries
 already tight and accurate. When you rewrite an entry, rewrite the WHOLE
 entry — never splice a fragment into one.
 
-REPORT: before -> after size per store, 2-5 lines on what was merged / demoted
+REPORT: before → after size per store, 2-5 lines on what was merged / demoted
 / removed, and whether the target was met (yes / no / partial + why).
 
 ---

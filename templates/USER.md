@@ -5,7 +5,7 @@
      threads/ and the project's AGENTS.md. FORMAT: §-separated single-line
      entries. When a preference changes, REPLACE the old entry — never leave
      two contradicting entries. Identity/preference entries are EXEMPT from
-     cold-tier demotion. BUDGET: >=20% free after the dream runs. -->
+     cold-tier demotion. BUDGET: >=20% free after the dream runs. -→
 
 Identity: ...
 Preference: ...

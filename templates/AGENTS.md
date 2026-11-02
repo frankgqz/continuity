@@ -7,16 +7,16 @@
      root; subdirectory AGENTS.md files work too and win for their subtree).
      NOT HERE: resumable work state (threads/), person-preference (USER.md),
      general tool lessons (MEMORY.md). If it would matter to a DIFFERENT
-     project, it does not belong in this file. -->
+     project, it does not belong in this file. -→
 
 ## Build & run
-<!-- how to install, build, test, deploy — the commands, verbatim -->
+<!-- how to install, build, test, deploy — the commands, verbatim -→
 
 ## Architecture
-<!-- the moving parts and how they connect -->
+<!-- the moving parts and how they connect -→
 
 ## Conventions
-<!-- naming, style, where things go in THIS project -->
+<!-- naming, style, where things go in THIS project -→
 
 ## Gotchas
-<!-- the traps: things that look wrong but aren't, and things that bite -->
+<!-- the traps: things that look wrong but aren't, and things that bite -→

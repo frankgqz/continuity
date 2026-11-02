@@ -11,7 +11,7 @@
   level up in memories\, not here)
 
 ## Rules (agent-facing)
-- Jenny's channel -> jenny.md; james's -> james.md; shared -> family.md or thread.md.
+- Jenny's channel → jenny.md; james's → james.md; shared → family.md or thread.md.
 - Dated facts keep their dates. Whole-entry edits. Never invent.
 - `?` marks settle on visible resolution only (a decision or completion).
 

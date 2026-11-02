@@ -33,8 +33,8 @@ IF THE GATE PASSES
    - USER.md preferences REPLACE on change — never two contradicting entries.
    - Identity and preference entries are EXEMPT from demotion.
    - Never invent facts. Never write about the dream itself in the stores.
-4. Cold-tier flows (dated appends): Jenny-specific detail -> jenny.md, James-specific
-   -> james.md, shared -> family.md, your own operating detail -> cold-memory.md.
+4. Cold-tier flows (dated appends): Jenny-specific detail → jenny.md, James-specific
+   → james.md, shared → family.md, your own operating detail → cold-memory.md.
    Promote keepers back up via add (≤3). Log flows in the diary.
 5. Headroom: finish with ≥20% of each store's cap free (compute from the live
    caps in the usage line). Trim by demoting, not deleting.
