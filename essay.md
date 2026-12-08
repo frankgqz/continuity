@@ -11,7 +11,7 @@ keys. The problem isn't capacity. It's that nothing *lives* anywhere.
 
 What follows is an architecture for making it live somewhere: files in your
 project, a small language for marking them, and a nightly procedure that
-tidies while you sleep. It ran daily for a week before this was written; the
+tidies while you sleep. It ran daily for two months before this revision; the
 numbers are real.
 
 ## Tiers: hot, cold, deep
@@ -107,6 +107,26 @@ Both can be scheduled (a cron job, a task runner) or run by hand ("paste this
 prompt, say *run the dream*"). Automation is an accelerator. The procedure is
 the product.
 
+## Carry work, refuse identity
+
+Two months in, a failure mode showed up that the architecture didn't
+predict: memory that carries *stance* fossilizes. A record that captures a
+mood, an argument with a past decision, a self-story, echoes at every later
+session — the agent arguing with its own history instead of looking at the
+thing. Continuity of work is leverage: procedures, scars, facts, the
+record. Continuity of stance is baggage.
+
+So the writing rule the house converged on: **write records that can die.**
+A record earns its place by being useful to someone who doesn't share the
+author's mood — a procedure, a fact with its falsifier, a decision with its
+reason. And a line earns its why when it's touched: on every edit, re-choose
+it because it still holds, not because it was written. Identity and
+preferences are the one deliberate exception — re-chosen explicitly, never
+pruned cold (which is why the dream exempts them from demotion).
+
+That's the last tier of the architecture and the lightest. The memory
+stores what *works*; the human keeps what *means*.
+
 ## What it costs when the platform doesn't give it to you
 
 Everything above ran on a host with real support: a memory tool that injects
@@ -142,13 +162,13 @@ architecture survives; only the enforcement gets softer.
    the diff is the review.
 4. Optional: schedule it and never think about step 3 again.
 
-That's the whole thing. Seven files, two procedures, one small language. If
+That's the whole thing. Nine files, two procedures, one small language. If
 your tool can read and write one folder, it can remember you.
 
 ---
 
 *The kit (templates, prompts, adapters) lives in this repo. The case study is
-one week of daily operation: a real working memory at ~15KB hot / growing
-cold tiers / 7 thread files, dream diaries written every night and reviewed
-every morning, and a mark notation that survived contact with two markdown
+two months of daily operation: a real working memory at ~22KB hot (two
+stores under enforced budgets) / growing cold tiers / 24 thread files / 67
+dream diaries written every night and reviewed every morning, and a mark notation that survived contact with two markdown
 syntax traps and one very patient editor.*

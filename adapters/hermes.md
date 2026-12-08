@@ -34,5 +34,7 @@ optional target in the run prompt.
 
 ## What hermes adds beyond the kit
 The memory tool (caps + enforced full-entry edits), the scheduled runner, and
-session transcripts the dream can mine. The kit does not require any of that —
+session transcripts the dream can mine. The queue sweep can also be split
+into its own scheduled job (same prompt scoped to pending/) — receipts are
+the accounting, so at-least-once delivery is safe. The kit does not require any of that —
 it is the same architecture with cheaper parts.

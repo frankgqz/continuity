@@ -16,6 +16,10 @@
   remaining themes are topic-based. Dated titled entries with a STATUS
   (ACTIVE / PARKED / COMPLETED).
 - `dreams/` — daily maintenance journals (the dream's diary, one file/day).
+- `pending/` — the flagged queue (optional): deep questions and thorny
+  topics that deserve a deeper pass than the day gave it. The dream sweeps
+  a few per run, writes dated receipts in the diary, and pans handled items
+  to an archive subfolder.
 - **Thread file anatomy (threads files ONLY — project AGENTS.md + notes use
   plain markdown):** `**Key points:**` living digest at the top (scales with
   content); dated entries below as `##` headings — structure, never marked;

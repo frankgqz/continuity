@@ -1,4 +1,4 @@
-# The nap — portable compression procedure (v0)
+# The nap — portable compression procedure (v1)
 
 On-demand space recovery. The dream's sibling, NOT a small dream: no gate, no
 mining conversations, no reorganization. It tidies the shelves; it does not
